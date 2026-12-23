@@ -1430,6 +1430,19 @@
     uint8arraylist "^3.0.2"
     uint8arrays "^6.1.1"
 
+"@libp2p/crypto@^5.2.2":
+  version "5.2.2"
+  resolved "https://registry.yarnpkg.com/@libp2p/crypto/-/crypto-5.2.2.tgz#b143121016adf70a2c17f5cf7e5c15b08db992a9"
+  integrity sha512-eRXv0OvzU0pYKKLPsD7hDicnH2cGI3brt5Asj7kkHpiOUF203na/W74G+CIflBooVPzP4SvCI0ut33DiPUA3rA==
+  dependencies:
+    "@libp2p/interface" "^3.5.0"
+    "@noble/curves" "^2.0.1"
+    "@noble/hashes" "^2.0.1"
+    multiformats "^14.0.0"
+    protons-runtime "^7.0.0"
+    uint8arraylist "^3.0.2"
+    uint8arrays "^6.1.1"
+
 "@libp2p/dcutr@^3.0.15":
   version "3.0.18"
   resolved "https://registry.yarnpkg.com/@libp2p/dcutr/-/dcutr-3.0.18.tgz#c16e242c0af6635eabf4b56f15937cb87620646a"
@@ -1641,6 +1654,17 @@
     multiformats "^13.4.0"
     weald "^1.1.0"
 
+"@libp2p/logger@^6.2.18":
+  version "6.2.18"
+  resolved "https://registry.yarnpkg.com/@libp2p/logger/-/logger-6.2.18.tgz#b5061d591e403f0ca7cc891b8e86fe302d24c140"
+  integrity sha512-oXOwlG8tIvC33bzXcV6PjWuTmFXsQp6Hdcwn+A2tYUA7PeGCJGEvRV7xgziAYVnP27LcXVxtXxzkv9TCYM/M1Q==
+  dependencies:
+    "@libp2p/interface" "^3.5.0"
+    "@multiformats/multiaddr" "^13.0.3"
+    interface-datastore "^10.0.1"
+    multiformats "^14.0.0"
+    weald "^1.1.0"
+
 "@libp2p/logger@^6.2.7":
   version "6.2.7"
   resolved "https://registry.yarnpkg.com/@libp2p/logger/-/logger-6.2.7.tgz#b04b3af44062df04eeee24d6a5ac0ed93c2f96f9"
@@ -1710,6 +1734,16 @@
     "@libp2p/utils" "^7.2.1"
     multiformats "^13.4.0"
 
+"@libp2p/peer-collections@^7.0.36":
+  version "7.0.36"
+  resolved "https://registry.yarnpkg.com/@libp2p/peer-collections/-/peer-collections-7.0.36.tgz#8f3eb92bcd26874af6776bd2522625c7cf0cd246"
+  integrity sha512-OCmC8TEFbykOalIH+YHQfDNQ5FD9/Nwu7pniKNBt+wP9h0+svaRdGZaejAdH2uVLPASVnJKREp7YW14u/lb48w==
+  dependencies:
+    "@libp2p/interface" "^3.5.0"
+    "@libp2p/peer-id" "^6.0.20"
+    "@libp2p/utils" "^7.4.8"
+    multiformats "^14.0.0"
+
 "@libp2p/peer-id@^6.0.0", "@libp2p/peer-id@^6.0.3", "@libp2p/peer-id@^6.0.6", "@libp2p/peer-id@^6.0.8":
   version "6.0.8"
   resolved "https://registry.yarnpkg.com/@libp2p/peer-id/-/peer-id-6.0.8.tgz#724e59109111a5b0d950f2c73f3b6f59cf9a2dde"
@@ -1720,6 +1754,16 @@
     multiformats "^13.4.0"
     uint8arrays "^5.1.0"
 
+"@libp2p/peer-id@^6.0.20":
+  version "6.0.20"
+  resolved "https://registry.yarnpkg.com/@libp2p/peer-id/-/peer-id-6.0.20.tgz#dd3cfd754bacdbd49672ecb9123866e2af1ea86d"
+  integrity sha512-dac/WcEOeOllhmmxDvam8WWM+IMfUqqgLx/c1+gQY+lC9iyfDtE1W6hKxhrTF3k+pYY5AnUhLG3shyaOjVQMQQ==
+  dependencies:
+    "@libp2p/crypto" "^5.2.2"
+    "@libp2p/interface" "^3.5.0"
+    multiformats "^14.0.0"
+    uint8arrays "^6.1.1"
+
 "@libp2p/peer-id@^6.0.9":
   version "6.0.9"
   resolved "https://registry.yarnpkg.com/@libp2p/peer-id/-/peer-id-6.0.9.tgz#ca9981f94f7b44cbdcb2cf8be2b638a913bbd48f"
@@ -1729,6 +1773,21 @@
     "@libp2p/interface" "^3.2.2"
     multiformats "^13.4.0"
     uint8arrays "^5.1.0"
+
+"@libp2p/peer-record@^9.0.21":
+  version "9.0.21"
+  resolved "https://registry.yarnpkg.com/@libp2p/peer-record/-/peer-record-9.0.21.tgz#8cbdd7d9d99b51cbeeeddfab3be91c31e6c4785b"
+  integrity sha512-8xlulQCvCm9O0fhpT8um21EovkW6Rc6LF+O04Sg/ktg3Nrd30ea7vu21w5fNuIJqXsS0zBPf1G4elmCyX2Op6A==
+  dependencies:
+    "@libp2p/crypto" "^5.2.2"
+    "@libp2p/interface" "^3.5.0"
+    "@libp2p/peer-id" "^6.0.20"
+    "@multiformats/multiaddr" "^13.0.3"
+    multiformats "^14.0.0"
+    protons-runtime "^7.0.0"
+    uint8-varint "^3.0.0"
+    uint8arraylist "^3.0.2"
+    uint8arrays "^6.1.1"
 
 "@libp2p/peer-record@^9.0.9":
   version "9.0.9"
@@ -1746,24 +1805,24 @@
     uint8arrays "^5.1.0"
 
 "@libp2p/peer-store@^12.0.18":
-  version "12.0.18"
-  resolved "https://registry.yarnpkg.com/@libp2p/peer-store/-/peer-store-12.0.18.tgz#0b7bd4783a2c500067b84e62646583974bcfd995"
-  integrity sha512-RLTW+5vQJY/em+xFqaZe6vN7M2dEVYjr+4XCevU5XWGGWfsZy+HC7DkoH+o3wqptnniCewqtpF1Vf8LhaivGXw==
+  version "12.0.38"
+  resolved "https://registry.yarnpkg.com/@libp2p/peer-store/-/peer-store-12.0.38.tgz#154f83765dcd244330fc3019ca122a5ae611d779"
+  integrity sha512-Vjp3QCGYmX1Ds+FyUr8kBYjtwjhuDsJCVXCwaRO/pUnH7BJcErdrETsZHf5aSeur+PFb/FtfJTnxoc8QIvsfAw==
   dependencies:
-    "@libp2p/crypto" "^5.1.17"
-    "@libp2p/interface" "^3.2.2"
-    "@libp2p/peer-collections" "^7.0.18"
-    "@libp2p/peer-id" "^6.0.8"
-    "@libp2p/peer-record" "^9.0.9"
-    "@multiformats/multiaddr" "^13.0.1"
-    interface-datastore "^9.0.1"
+    "@libp2p/crypto" "^5.2.2"
+    "@libp2p/interface" "^3.5.0"
+    "@libp2p/peer-collections" "^7.0.36"
+    "@libp2p/peer-id" "^6.0.20"
+    "@libp2p/peer-record" "^9.0.21"
+    "@multiformats/multiaddr" "^13.0.3"
+    interface-datastore "^10.0.1"
     it-all "^3.0.9"
-    main-event "^1.0.1"
+    main-event "^1.0.5"
     mortice "^3.3.1"
-    multiformats "^13.4.0"
-    protons-runtime "^6.0.1"
-    uint8arraylist "^2.4.8"
-    uint8arrays "^5.1.0"
+    multiformats "^14.0.0"
+    protons-runtime "^7.0.0"
+    uint8arraylist "^3.0.2"
+    uint8arrays "^6.1.1"
 
 "@libp2p/ping@^3.1.0":
   version "3.1.3"
@@ -1910,6 +1969,36 @@
     uint8-varint "^2.0.4"
     uint8arraylist "^2.4.8"
     uint8arrays "^5.1.0"
+
+"@libp2p/utils@^7.4.8":
+  version "7.4.8"
+  resolved "https://registry.yarnpkg.com/@libp2p/utils/-/utils-7.4.8.tgz#ec4948fc3f777d7e4c854b572c98fb6d5b675464"
+  integrity sha512-ukB9pFVVogJcy/bJjALU2RXoToBMjHOn6DxKp3CpHv/25VZYRup9zhkxyLK7jpjdcQ/7I0mYDnrr7XenvlGqhQ==
+  dependencies:
+    "@chainsafe/is-ip" "^2.1.0"
+    "@chainsafe/netmask" "^2.0.0"
+    "@libp2p/interface" "^3.5.0"
+    "@libp2p/logger" "^6.2.18"
+    "@multiformats/multiaddr" "^13.0.3"
+    "@multiformats/multiaddr-matcher" "^3.0.2"
+    "@sindresorhus/fnv1a" "^4.0.0"
+    any-signal "^4.1.1"
+    cborg "^7.0.0"
+    delay "^7.0.0"
+    is-loopback-addr "^2.0.2"
+    it-length-prefixed "^11.0.1"
+    it-pipe "^3.0.1"
+    it-pushable "^3.2.3"
+    it-stream-types "^2.0.2"
+    main-event "^1.0.5"
+    p-defer "^4.0.1"
+    p-event "^8.0.1"
+    progress-events "^1.1.0"
+    protons-runtime "^7.0.0"
+    race-signal "^2.0.0"
+    uint8-varint "^3.0.0"
+    uint8arraylist "^3.0.2"
+    uint8arrays "^6.1.1"
 
 "@libp2p/webrtc@^6.0.16":
   version "6.0.20"
@@ -2362,6 +2451,11 @@
   version "3.1.0"
   resolved "https://registry.yarnpkg.com/@sindresorhus/fnv1a/-/fnv1a-3.1.0.tgz#f8e46597298f6fd4c12dc901cdd4e73beb4d24fa"
   integrity sha512-KV321z5m/0nuAg83W1dPLy85HpHDk7Sdi4fJbwvacWsEhAh+rZUW4ZfGcXmUIvjZg4ss2bcwNlRhJ7GBEUG08w==
+
+"@sindresorhus/fnv1a@^4.0.0":
+  version "4.0.0"
+  resolved "https://registry.yarnpkg.com/@sindresorhus/fnv1a/-/fnv1a-4.0.0.tgz#d3586934924eaba6a0855c991e8e8487c5296a0a"
+  integrity sha512-af0YajY4aVnezXbYy6ni/v0qeRQHsERAB5wkrHkwrhemdZVnwhLg/3qx8j3fcOtjeA+bXOC+Sf9tudq7A207Bg==
 
 "@sindresorhus/is@^4.0.0":
   version "4.6.0"
@@ -3107,6 +3201,11 @@ cborg@^5.0.0, cborg@^5.0.1, cborg@^5.1.0:
   version "5.1.1"
   resolved "https://registry.yarnpkg.com/cborg/-/cborg-5.1.1.tgz#d6d6959112209003616261368269b6bc86f1b6c6"
   integrity sha512-BDbSRIp6XrQXkTc7g+DN0RB9RrDPTUfals2ecWUlt3juPLjbAvy/V72mJcXY0Ehu0Dq/3WpNCOCT68HUTbW+lw==
+
+cborg@^7.0.0:
+  version "7.0.1"
+  resolved "https://registry.yarnpkg.com/cborg/-/cborg-7.0.1.tgz#d54d737dbd54ea38daac69806f1f191a09ad0d05"
+  integrity sha512-R4sMyRyL6ks4QsQBE4KD+NJFavdZO6zGLxJKxZuodUbzdv6PY492rUSMS8nMobEByDqS+geDCNGIGbaWvHEK3A==
 
 chai@^4.2.0:
   version "4.5.0"
@@ -4715,6 +4814,15 @@ interface-blockstore@^6.0.0, interface-blockstore@^6.0.1, interface-blockstore@^
     interface-store "^7.0.0"
     multiformats "^13.4.2"
 
+interface-datastore@^10.0.1:
+  version "10.0.1"
+  resolved "https://registry.yarnpkg.com/interface-datastore/-/interface-datastore-10.0.1.tgz#d4dbc0ffef74f2b0cd90b32f7691a5a4dee66de7"
+  integrity sha512-DYMj/Og5Cz1Qwkx6/x5KRvR8SYEX7rVAv3KKCm2NzTwWSfpNAC4PahjcYbHyoZBP6zPWrhQv5n5wE+vaDdgSAg==
+  dependencies:
+    abort-error "^1.0.2"
+    interface-store "^8.0.0"
+    uint8arrays "^6.1.1"
+
 interface-datastore@^9.0.0, interface-datastore@^9.0.1, interface-datastore@^9.0.2, interface-datastore@^9.0.3:
   version "9.0.3"
   resolved "https://registry.yarnpkg.com/interface-datastore/-/interface-datastore-9.0.3.tgz#ad181f970cf4756cbe3e416043634f7daaabb86a"
@@ -4727,6 +4835,13 @@ interface-store@^7.0.0, interface-store@^7.0.2:
   version "7.0.2"
   resolved "https://registry.yarnpkg.com/interface-store/-/interface-store-7.0.2.tgz#77b4a2cc426757cb7aa1745f4bacb14c17ea1c63"
   integrity sha512-KYOPcDH+1peaPhSeoZujR5nwkVeola1EdrnrlHTIM0HRNUs9B0aTsUQMH5kTmIjaQq1BOowoUyoCamgL8IMyww==
+
+interface-store@^8.0.0:
+  version "8.0.0"
+  resolved "https://registry.yarnpkg.com/interface-store/-/interface-store-8.0.0.tgz#2a6d8c5a300c0da272e9ff44038958082aa591a1"
+  integrity sha512-e2+s3EEROzM+Wlas4hU3zveTUscvVMf1BOvdsJfpzFm19SoEXLVadpACjWOnM491HqGpvtfFnevyiaN8W+I6Eg==
+  dependencies:
+    abort-error "^1.0.2"
 
 ip-regex@^4.0.0:
   version "4.3.0"
@@ -5083,6 +5198,17 @@ it-length-prefixed@^10.0.1:
     uint8arraylist "^2.0.0"
     uint8arrays "^5.0.1"
 
+it-length-prefixed@^11.0.1:
+  version "11.0.1"
+  resolved "https://registry.yarnpkg.com/it-length-prefixed/-/it-length-prefixed-11.0.1.tgz#975759d01edbabc98f7da127ccce03d3fa921429"
+  integrity sha512-0Cy4RHFiL2CH060Lkigq0N37VaPg7oSylG6YjXErq+ccJFYcNEWNzxNjbqceio/sY1C+q84vZXOCE6/C0flYfQ==
+  dependencies:
+    it-reader "^7.0.0"
+    it-stream-types "^2.0.1"
+    uint8-varint "^3.0.0"
+    uint8arraylist "^3.0.1"
+    uint8arrays "^6.1.0"
+
 it-length-prefixed@^5.0.2:
   version "5.0.3"
   resolved "https://registry.yarnpkg.com/it-length-prefixed/-/it-length-prefixed-5.0.3.tgz#77fbd99b89aa6cdd79fad62c962423b413db7045"
@@ -5216,6 +5342,14 @@ it-reader@^6.0.1:
   dependencies:
     it-stream-types "^2.0.1"
     uint8arraylist "^2.0.0"
+
+it-reader@^7.0.0:
+  version "7.0.0"
+  resolved "https://registry.yarnpkg.com/it-reader/-/it-reader-7.0.0.tgz#0c7fde87a7c7bfaa63e5ea8dd55da39dd4c2384c"
+  integrity sha512-bTWQPHH1if8N1K9XeidDjhTDm51ALbOksMa9uCZVVsQkoIPXP0XVKM88/Ynqr7HS18La/P1Kvu7C73j4rRoKWQ==
+  dependencies:
+    it-stream-types "^2.0.1"
+    uint8arraylist "^3.0.1"
 
 it-sort@^3.0.9:
   version "3.0.11"
@@ -6052,6 +6186,13 @@ p-event@^7.0.0:
   dependencies:
     p-timeout "^7.0.1"
 
+p-event@^8.0.1:
+  version "8.0.2"
+  resolved "https://registry.yarnpkg.com/p-event/-/p-event-8.0.2.tgz#57aa91c0570e74f5bafbed1468031ede9d977533"
+  integrity sha512-Pw3vXLa+0Gp43DyxuB/P+nWP+jJptOO0pA8Tltl9q3il1PbVn2DoB/VZoEnqV1XMdYDrANL99lIWx+6/rR3b0g==
+  dependencies:
+    p-timeout "^8.0.0"
+
 p-fifo@^1.0.0:
   version "1.0.0"
   resolved "https://registry.yarnpkg.com/p-fifo/-/p-fifo-1.0.0.tgz#e29d5cf17c239ba87f51dde98c1d26a9cfe20a63"
@@ -6111,6 +6252,11 @@ p-timeout@^7.0.0, p-timeout@^7.0.1:
   version "7.0.1"
   resolved "https://registry.yarnpkg.com/p-timeout/-/p-timeout-7.0.1.tgz#95680a6aa693c530f14ac337b8bd32d4ec6ae4f0"
   integrity sha512-AxTM2wDGORHGEkPCt8yqxOTMgpfbEHqF51f/5fJCmwFC3C/zNcGT63SymH2ttOAaiIws2zVg4+izQCjrakcwHg==
+
+p-timeout@^8.0.0:
+  version "8.1.0"
+  resolved "https://registry.yarnpkg.com/p-timeout/-/p-timeout-8.1.0.tgz#c933b9dee872ae892f4e52782e47560e8250456e"
+  integrity sha512-vajKtRMD6MqeaVhwkUVwoFTBEXwxn4MDUV9M1A8FNG5KS7Tg3nN0a9RrKjGYI8LApm0zHHcGSo6JTFD+2jzrmA==
 
 p-wait-for@^6.0.0:
   version "6.0.0"
